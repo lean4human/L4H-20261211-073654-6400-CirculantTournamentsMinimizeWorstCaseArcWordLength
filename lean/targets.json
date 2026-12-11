@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-073654-6400-CirculantTournamentsMinimizeWorstCaseArcWordLength",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Conjecture Three dot Sixteen in the original preprint asserts that for every odd integer $n\\ge 3$, every $r\\in[n-1]$, and every $T\\in\\operatorname{Tour}_n$,\n$$\n\\ell^{\\mathrm{Tour}}_{\\min}(n,r)=\\ell(\\kappa_n,r).\n$$\nIt further asserts that for every such $n$,\n$$\n\\ell^{\\mathrm{Tour}}_{\\min}(n,2)=n+1,\n\\qquad\n\\ell^{\\mathrm{Tour}}_{\\min}(n,r)=n+r\n\\quad\\text{for every }3\\le r\\le (n+1)/2,\n$$\nwhere the rank restriction at the right applies to the second formula in this display.\n\nThe rank-two formula fails at $n=3$. Table Two of the same preprint gives $\\ell^{\\mathrm{Tour}}_{\\min}(3,2)=6$, whereas the formula gives $4$. The target records the conjecture with its stated order range.",
+          "title": "The minimum worst-case arc word length in odd-order strong tournaments",
+          "value": "The conjecture identifies a circulant tournament as minimizing the largest shortest arc word length at every rank on an odd number of vertices. It also proposes exact values at rank two and at the subsequent ranks up to half the order rounded up. The stated rank-two formula fails for three vertices."
+        },
+        "zh": {
+          "statement": "预印本的猜想三点十六断言，对每个奇数 $n\\ge 3$、每个 $r\\in[n-1]$ 以及每个 $T\\in\\operatorname{Tour}_n$，都有\n$$\n\\ell^{\\mathrm{Tour}}_{\\min}(n,r)=\\ell(\\kappa_n,r).\n$$\n此外，对每个这样的 $n$，原文还断言\n$$\n\\ell^{\\mathrm{Tour}}_{\\min}(n,2)=n+1,\n\\qquad\n\\ell^{\\mathrm{Tour}}_{\\min}(n,r)=n+r\n\\quad\\text{对所有 }3\\le r\\le (n+1)/2,\n$$\n其中右端的秩范围适用于该行的第二个公式。\n\n秩二公式在 $n=3$ 时不成立。同一预印本的表二给出 $\\ell^{\\mathrm{Tour}}_{\\min}(3,2)=6$，而猜想公式给出 $4$。形式化目标保留猜想写出的阶数范围。",
+          "title": "奇数阶强竞赛图中最大最短弧词长度的极小值猜想",
+          "value": "该猜想主张，在奇数阶强竞赛图中，循环竞赛图在每个秩都使最大最短弧词长度达到极小值。猜想还给出秩二及其后直到阶数一半向上取整为止的精确公式。秩二公式在三阶时不成立。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Peter J. Cameron",
+          "Alonso Castillo-Ramirez",
+          "Maximilien Gadouleau",
+          "James D. Mitchell"
+        ],
+        "locator": "First arXiv version. Section Three, subsection Two, Conjecture Three dot Sixteen, printed and PDF page sixteen. The generators and rank are defined in Section One. The class of strong tournaments, the minimum, and the circulant tournament are defined on pages twelve through fourteen.",
+        "path": "README.md",
+        "prior_credit": "The four authors proposed the conjecture in their first arXiv version. Table Two and Lemma Three dot Ten of that preprint give the three-vertex obstruction to the rank-two formula.",
+        "revision": "45b38f8004d70605dd7eca3cee19913be0210007",
+        "sha256": "804f220b80da0c7649dad94b25b4c8cf61b8c7bd9bc1058ea9b7c50d62ebfc66"
+      },
+      "state": "preparing",
+      "target_digest": "ea0dfba565f849a3ba42647d96db10fa13029eefa1eaac536ef0913deae5c119"
+    }
+  }
 }
